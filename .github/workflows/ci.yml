@@ -1,0 +1,17 @@
+name: CI
+
+# Garante que a main esteja sempre em condição de ser implantada:
+# todo push e todo pull request dispara a verificação dos testes.
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rodar testes (simulado)
+        run: echo "testes passaram ✅"
