@@ -25,3 +25,9 @@ def buscar(email):
 def listar():
     """Retorna todos os usuários cadastrados."""
     return list(usuarios.values())
+
+
+def homepage():
+    """Serve a página inicial da aplicação (static/homepage.html)."""
+    with open("static/homepage.html", encoding="utf-8") as f:
+        return f.read()
